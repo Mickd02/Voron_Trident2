@@ -101,3 +101,14 @@ is_system_service = False
 origin = https://github.com/Cartographer3D/cartographer_firmware.git
 primary_branch = main
 
+[update_manager phase_correction]
+type = git_repo
+path = ~/klipper-phase-correction
+origin = https://github.com/tetsu97/klipper-phase-correction.git
+primary_branch = main
+channel = beta
+managed_services = klipper
+info_tags = 
+	desc=Phase correction (Klipper plugin)
+pinned_commit = 88032372a6c63d4c348cd0fa17a3e261fda075fc
+
